@@ -1,6 +1,10 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Amorfeo Studio</title>
-<meta name="claude:search" content="Maqueta de Amorfeo Studio, una vitrina de inspiraciones de piezas hechas a mano por encargo en Palermo, Buenos Aires. Galería con categorías (prendas, accesorios, objetos), precios desde, formulario para pedir presupuesto, preguntas frecuentes y un panel de administración con login para cargar inspiraciones y gestionar pedidos. Estética de atelier en negro, lino beige y bordó. Parecido al portfolio de una diseñadora.">
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Inspiraciones de accesorios y prendas hechos a mano en Palermo, CABA. Elegí una, sumá tu variante y pedí presupuesto. Envíos a toda Argentina.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
@@ -360,7 +364,7 @@ html.intro-on,html.intro-on body{overflow:hidden}
 #intro .i-title{position:absolute; left:0; right:0; display:flex; flex-direction:column; pointer-events:none; font-family:'Fraunces',Georgia,'Times New Roman',serif; font-weight:700; line-height:1; letter-spacing:-.015em; color:#0a0909}
 #intro .i-line{flex:1 1 0; display:flex; justify-content:center; align-items:center; white-space:nowrap; min-height:0}
 #intro .i-ch{display:inline-block; opacity:0}
-#intro .i-skip{position:absolute; bottom:calc(22px + env(safe-area-inset-bottom,0px)); left:50%; transform:translateX(-50%); background:#fff; border:0; border-bottom:1px solid #0a0909; color:#0a0909; padding:7px 10px; cursor:pointer; letter-spacing:.14em; text-transform:uppercase; font-size:.72rem}
+#intro .i-skip{position:fixed; z-index:2; bottom:calc(22px + env(safe-area-inset-bottom,0px)); left:50%; transform:translateX(-50%); background:#fff; border:0; border-bottom:1px solid #0a0909; color:#0a0909; padding:12px 14px; min-height:44px; cursor:pointer; letter-spacing:.14em; text-transform:uppercase; font-size:.72rem}
 #intro .i-skip:focus-visible{outline:2px solid var(--accent); outline-offset:4px}
 </style>
 
@@ -1195,3 +1199,5 @@ FORM_HTML=$('#form-slot').innerHTML;
 renderPublic(); bindForm(); initDb(); route(); startIntro();
 })();
 </script>
+
+</html>
