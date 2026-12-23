@@ -365,6 +365,24 @@ html.gal-on,html.gal-on body{overflow:hidden}
 .p-faq details[open] p{position:absolute; left:0; right:0; top:100%; margin:0; padding:clamp(10px,1.8vh,16px) 18px; max-width:none; background:#fff; border:1px solid var(--line); border-top:0; box-shadow:0 10px 24px rgba(20,12,14,.12)}
 .p-faq details:nth-last-of-type(-n+4)[open] p{top:auto; bottom:100%; border-top:1px solid var(--line); border-bottom:0; box-shadow:0 -10px 24px rgba(20,12,14,.12)}
 }
+/* adornos del bloque 5 (según referencia 1920x1080) */
+.fd{position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0}
+.fe{position:absolute; max-width:none; height:auto; display:block; user-select:none; -webkit-user-drag:none}
+.p-foot>.in{position:relative; z-index:1}
+.fe-tape{left:75.05vw; top:.1vh; width:9.58vw; filter:drop-shadow(0 4px 5px rgba(20,12,14,.16))}
+.fe-pins{left:9.58vw; top:27.6vh; width:15.94vw; filter:drop-shadow(0 3px 4px rgba(20,12,14,.14))}
+.fe-scis{left:41.9vw; top:5.75vh; width:20.4vw; filter:drop-shadow(0 4px 5px rgba(20,12,14,.16))}
+.fe-pin1{left:2.97vw; top:39.35vh; width:6.05vw; filter:drop-shadow(0 2px 3px rgba(20,12,14,.14))}
+.fe-fb{left:65.2vw; top:70.93vh; width:11.04vw}
+.fe-fa{left:55.21vw; top:76.11vh; width:14.69vw}
+@media (max-width:700px){
+.fe-tape{left:79vw; top:-.5vh; width:17vw}
+.fe-scis{left:20vw; top:3vh; width:40vw}
+.fe-pins{left:4vw; top:33vh; width:44vw}
+.fe-pin1{left:53vw; top:34vh; width:13vw}
+.fe-fb{left:66vw; top:32vh; width:24vw}
+.fe-fa{left:55vw; top:44vh; width:30vw}
+}
 /* panel con el estilo de la web */
 #admin{background:var(--bg); min-height:100vh; padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px)); padding-bottom:clamp(28px,6vh,56px)}
 #admin .wrap{max-width:1180px}
@@ -447,7 +465,7 @@ html.intro-on,html.intro-on body{overflow:hidden}
       <div><details><summary>¿Qué es Amorfeo Studio?</summary><p>Amorfeo Studio es un espacio de piezas hechas a mano por encargo, desde Palermo, Buenos Aires. Las inspiraciones de esta web son cosas que hago por gusto y por placer.</p></details><details><summary>¿Es una tienda online?</summary><p>No. Esta web es una vitrina de inspiraciones. No se paga acá: pedís un presupuesto y lo seguimos por mail.</p></details><details><summary>¿Cómo pido una pieza?</summary><p>Elegís una inspiración, completás el formulario con tu variante y yo te respondo por mail con el precio final.</p></details><details><summary>¿Cuánto cuesta?</summary><p>Cada inspiración muestra un precio &quot;desde&quot;. El precio final lo defino yo, una vez que me contás qué pieza querés y con qué variante.</p></details><details><summary>¿Puedo cambiar colores o hacer una variante?</summary><p>Sí. Podés sumar tu variante personal a cualquier inspiración: colores, talle, materiales o el detalle que imagines.</p></details><details><summary>¿Puedo proponer una idea que no está en la web?</summary><p>Sí. En el formulario elegís &quot;Tengo una idea propia&quot; y me la contás.</p></details><details><summary>¿Hacés varias unidades de la misma pieza?</summary><p>Depende de la pieza. Indicá la cantidad en el formulario y te digo qué se puede.</p></details><details><summary>¿Cómo se define la fecha de entrega?</summary><p>La fecha de entrega se acuerda entre las dos partes, después del presupuesto.</p></details><details><summary>¿Puedo retirar la pieza o la recibo por correo?</summary><p>Las dos opciones son posibles. Retiro o envío desde Palermo, CABA, Buenos Aires, Argentina, y despacho por correo a todas las provincias.</p></details><details><summary>¿Hacés envíos internacionales?</summary><p>Por el momento no hago envíos internacionales. Solo envío dentro de Argentina.</p></details><details><summary>¿Dónde compro piezas que ya están hechas?</summary><p>Las piezas ya hechas se venden en el <a href="https://listado.mercadolibre.com.ar/_CustId_3536853926" target="_blank" rel="noopener noreferrer">perfil de Mercado Libre</a> de Amorfeo y por mensaje directo en <a href="https://www.instagram.com/amorfeo___/" target="_blank" rel="noopener noreferrer">Instagram @amorfeo___</a>.</p></details></div>
     </div></section>
   </main>
-  <footer class="pnl p-sheet p-foot"><div class="in">
+  <footer class="pnl p-sheet p-foot"><div class="fd" aria-hidden="true"><img class="fe fe-tape" src="deco/foot-tape.webp" alt="" decoding="async"><img class="fe fe-pins" src="deco/foot-pins.webp" alt="" decoding="async"><img class="fe fe-scis" src="deco/foot-scissors-r.webp" alt="" decoding="async"><img class="fe fe-pin1" src="deco/foot-pin1-r.webp" alt="" decoding="async"><img class="fe fe-fb" src="deco/foot-feather-b.webp" alt="" decoding="async"><img class="fe fe-fa" src="deco/foot-feather-a.webp" alt="" decoding="async"></div><div class="in">
     <div><p class="mono">Amorfeo Studio</p><p>Piezas hechas a mano, por encargo. Palermo, CABA, Buenos Aires, Argentina. Retiro o envío desde Palermo.</p></div>
     <div><p class="mono">Piezas ya hechas</p><p><a href="https://listado.mercadolibre.com.ar/_CustId_3536853926" target="_blank" rel="noopener noreferrer">Perfil de Mercado Libre</a><br><a href="https://www.instagram.com/amorfeo___/" target="_blank" rel="noopener noreferrer">Instagram @amorfeo___</a></p></div>
     <p class="legal">© 2026 Amorfeo. Actualizado en diciembre de 2026.</p>
