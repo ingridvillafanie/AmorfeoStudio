@@ -192,7 +192,7 @@ section{padding:clamp(40px,6vw,72px) 0; border-top:1px solid var(--line)}
 
 /* cómo funciona */
 .steps{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:26px}
-.steps li{border-top:2px solid var(--ink); padding-top:14px}
+.steps li{border-top:1px solid var(--ink); padding-top:14px}
 .steps .mono{display:block; margin-bottom:8px}
 .steps p{color:var(--ink2); margin-top:6px; font-size:.95rem}
 
@@ -383,6 +383,7 @@ html.gal-on,html.gal-on body{overflow:hidden}
 .fe-fb{left:66vw; top:32vh; width:24vw}
 .fe-fa{left:55vw; top:44vh; width:30vw}
 }
+.p-how .sec-head{padding-top:25px} /* mantiene el título donde estaba al quitar 'Proceso' */
 /* panel con el estilo de la web */
 #admin{background:var(--bg); min-height:100vh; padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px)); padding-bottom:clamp(28px,6vh,56px)}
 #admin .wrap{max-width:1180px}
@@ -438,8 +439,7 @@ html.intro-on,html.intro-on body{overflow:hidden}
     </section>
     <section id="como-funciona" class="pnl p-top p-how" aria-labelledby="h-como"><img class="hd hd-gems2" src="deco/home2-gems.webp" alt="" aria-hidden="true" decoding="async"><div class="in">
       <div class="sec-head">
-        <span class="mono">Proceso</span>
-        <h2 id="h-como">Cómo se hace un <em>pedido</em></h2>
+        <h2 id="h-como">¿Cómo se hace un <em>pedido</em>?</h2>
       </div>
       <ol class="steps">
         <li class="zl"><img class="zip-line" src="deco/home2-zipper.webp" alt="" aria-hidden="true" decoding="async"><span class="mono">Paso 1</span><h3>Elegí una inspiración</h3><p>Mirá las que dejo acá y quedate con la que te guste.</p></li>
