@@ -333,10 +333,11 @@ html.gal-on,html.gal-on body{overflow:hidden}
 .p-home>.in{position:relative; z-index:1}
 @media (max-width:700px){.hd-needle{left:-2vw; top:35vh; width:52vw}.hd-pearls{left:64vw; top:33vh; width:34vw}}
 /* adornos del bloque 2 (referencia 1920x1080) */
-.hd-gems2{left:78.9vw; top:-.4vh; width:21.5vw; z-index:0}
-.hd-zip{left:7.32vw; top:-6.2vh; width:31.25vw; z-index:3; filter:drop-shadow(0 4px 4px rgba(20,12,14,.2))}
+.hd-gems2{left:80.4vw; top:-.3vh; width:20.4vw; z-index:0}
 .p-how>.in{position:relative; z-index:1}
-@media (max-width:700px){.hd-gems2{left:68vw; top:40vh; width:31vw}.hd-zip{left:1vw; top:calc(46vh - 30.5vw); width:66vw}}
+@media (max-width:700px){.hd-gems2{left:68vw; top:46vh; width:30vw}.p-how .steps li.zl{padding-top:44px}.zip-line{width:100%}}
+.p-how .steps li.zl{position:relative; border-top-color:transparent}
+.zip-line{position:absolute; left:0; top:0; width:128%; max-width:none; height:auto; transform:translate(-8.75%,-46.25%); pointer-events:none; user-select:none; z-index:3; filter:drop-shadow(0 4px 4px rgba(20,12,14,.2))}
 /* panel con el estilo de la web */
 #admin{background:var(--bg); min-height:100vh; padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px)); padding-bottom:clamp(28px,6vh,56px)}
 #admin .wrap{max-width:1180px}
@@ -390,13 +391,13 @@ html.intro-on,html.intro-on body{overflow:hidden}
       <h1 class="sr-only">Amorfeo Studio: piezas hechas a mano por encargo en Palermo, Buenos Aires</h1>
       <p class="home-text"><span class="ht-a">Acá dejo <em>inspiraciones</em> de cosas que podría hacer por gusto y por placer.</span><span class="ht-b">Elegí la que te guste, sumale tu <em>variante personal</em> y pedí tu <em>presupuesto</em>.</span><span class="ht-c">¿Tenés una idea que no está acá? También podés <button type="button" data-act="pedir" data-id="">proponerla</button>.</span></p>
     </section>
-    <section id="como-funciona" class="pnl p-top p-how" aria-labelledby="h-como"><img class="hd hd-gems2" src="deco/home2-gems.webp" alt="" aria-hidden="true" decoding="async"><img class="hd hd-zip" src="deco/home2-zipper.webp" alt="" aria-hidden="true" decoding="async"><div class="in">
+    <section id="como-funciona" class="pnl p-top p-how" aria-labelledby="h-como"><img class="hd hd-gems2" src="deco/home2-gems.webp" alt="" aria-hidden="true" decoding="async"><div class="in">
       <div class="sec-head">
         <span class="mono">Proceso</span>
         <h2 id="h-como">Cómo se hace un <em>pedido</em></h2>
       </div>
       <ol class="steps">
-        <li><span class="mono">Paso 1</span><h3>Elegí una inspiración</h3><p>Mirá las que dejo acá y quedate con la que te guste.</p></li>
+        <li class="zl"><img class="zip-line" src="deco/home2-zipper.webp" alt="" aria-hidden="true" decoding="async"><span class="mono">Paso 1</span><h3>Elegí una inspiración</h3><p>Mirá las que dejo acá y quedate con la que te guste.</p></li>
         <li><span class="mono">Paso 2</span><h3>Sumale tu variante</h3><p>Colores, talle, materiales o el detalle personal que imagines. También podés proponer una idea propia.</p></li>
         <li><span class="mono">Paso 3</span><h3>Pedime el presupuesto</h3><p>Te envío el precio final y acordamos juntos la fecha de entrega.</p></li>
       </ol>
