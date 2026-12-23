@@ -1,0 +1,15 @@
+# Amorfeo Studio
+
+> Amorfeo Studio es la vitrina web de Amorfeo, un estudio experimental de Palermo, Ciudad Autónoma de Buenos Aires, Argentina, que hace a mano prendas, accesorios y objetos por encargo. No es una tienda con pago online: se elige una inspiración, se suma una variante propia y se pide un presupuesto por mail.
+
+## Qué ofrece
+- Inspiraciones en tres categorías: Prendas, Accesorios y Objetos, cada una con precio "desde".
+- Se puede pedir una variante (colores, talle, materiales, detalles) o proponer una idea propia.
+- El precio final y la fecha de entrega se acuerdan por mail después de pedir el presupuesto.
+- Retiro o envío desde Palermo, CABA. Despacho por correo a todas las provincias de Argentina. Por el momento no hay envíos internacionales.
+
+## Páginas
+- [Inicio e inspiraciones](https://amorfeostudio.vercel.app/): cómo se hace un pedido, galería de inspiraciones y preguntas frecuentes.
+
+## Contacto
+- Instagram: @amorfeo___
