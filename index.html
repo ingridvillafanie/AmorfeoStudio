@@ -338,6 +338,12 @@ html.gal-on,html.gal-on body{overflow:hidden}
 @media (max-width:700px){.hd-gems2{left:68vw; top:46vh; width:30vw}.p-how .steps li.zl{padding-top:44px}.zip-line{width:100%}}
 .p-how .steps li.zl{position:relative; border-top-color:transparent}
 .zip-line{position:absolute; left:0; top:0; width:128%; max-width:none; height:auto; transform:translate(-8.75%,-46.25%); pointer-events:none; user-select:none; z-index:3; filter:drop-shadow(0 4px 4px rgba(20,12,14,.2))}
+/* adornos del bloque 3 (referencia 1920x1080) */
+.hd-gems3{left:0; top:0; width:23.96vw; z-index:0}
+.p-gal>.in{position:relative; z-index:1}
+#filters .chip{position:relative; overflow:visible}
+.needle-thru{position:absolute; left:-67.7%; top:-218%; width:233.5%; max-width:none; height:auto; pointer-events:none; user-select:none; z-index:6}
+@media (max-width:700px){.hd-gems3{left:-1vw; top:-1vh; width:34vw}.needle-thru{width:112%; left:-32%; top:-115%}}
 /* panel con el estilo de la web */
 #admin{background:var(--bg); min-height:100vh; padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px)); padding-bottom:clamp(28px,6vh,56px)}
 #admin .wrap{max-width:1180px}
@@ -402,7 +408,7 @@ html.intro-on,html.intro-on body{overflow:hidden}
         <li><span class="mono">Paso 3</span><h3>Pedime el presupuesto</h3><p>Te envío el precio final y acordamos juntos la fecha de entrega.</p></li>
       </ol>
     </div></section>
-    <section id="inspiraciones" class="pnl p-top p-gal" aria-labelledby="h-ref"><div class="in">
+    <section id="inspiraciones" class="pnl p-top p-gal" aria-labelledby="h-ref"><img class="hd hd-gems3" src="deco/gal-gems.webp" alt="" aria-hidden="true" decoding="async"><div class="in">
       <div class="gal-head"><div class="sec-head">
         <span class="mono">Galería</span>
         <h2 id="h-ref">Inspiraciones para <em>encargar</em></h2>
@@ -706,7 +712,7 @@ function renderPublic(){
   var refs=visibleRefs();
   if(state.gfilter!=='Todas'&&CATS.indexOf(state.gfilter)<0) state.gfilter='Todas';
   var f='<button class="chip" type="button" data-act="gal" data-c="Todas">Todas</button>';
-  CATS.forEach(function(c){f+='<button class="chip" type="button" data-act="gal" data-c="'+esc(c)+'">'+esc(c)+'</button>'});
+  CATS.forEach(function(c){f+='<button class="chip" type="button" data-act="gal" data-c="'+esc(c)+'">'+esc(c)+(c==='Objetos'?'<img class="needle-thru" src="deco/gal-needle.webp" alt="" aria-hidden="true">':'')+'</button>'});
   $('#filters').innerHTML=f;
   $('#grid').innerHTML=refs.map(cardHTML).join('');
   renderGal();
